@@ -1,0 +1,1 @@
+import{T as a}from"./Tabbar-D6zLm_iD.js";import{c as o,a as r,e as t,o as s}from"./index-BFAEO9kc.js";import"./_plugin-vue_export-helper-DlAUqK2U.js";const i={__name:"Shopping",setup(n){return(p,e)=>(s(),o("div",null,[e[0]||(e[0]=r("div",null,"商城页面",-1)),t(a)]))}};export{i as default};

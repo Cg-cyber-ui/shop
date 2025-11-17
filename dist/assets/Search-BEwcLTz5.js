@@ -1,0 +1,1 @@
+/* empty css                                               */import{c as o,a as t,e as r,h as a,o as s}from"./index-BFAEO9kc.js";const c={class:"search"},m={__name:"Search",setup(n){return(_,p)=>{const e=a("router-view");return s(),o("div",null,[t("div",c,[r(e)])])}}};export{m as default};
